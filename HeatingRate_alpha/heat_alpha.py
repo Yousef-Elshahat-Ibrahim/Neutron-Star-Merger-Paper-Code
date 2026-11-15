@@ -9,10 +9,11 @@ eV = 1.60218e-12
 MeV = 1.0e6*eV
 mu = 1.66054e-24
 c = 2.99792458e10
+
 def calc_heating_rate(Mej,vej, Amin,Amax,ffraction,kappa_effs,alpha_max,alpha_min,n):
 
     t_initial = 0.01*day
-    t_final = 1000.*day
+    t_final = 2000.*day
     delta_t = 0.3#0.3
 
     Nth = 40#40 for default
@@ -32,13 +33,6 @@ def calc_heating_rate(Mej,vej, Amin,Amax,ffraction,kappa_effs,alpha_max,alpha_mi
         tmpA += float(A)*fraction[A]
 
     Aave = tmpA/Xtot
-
-
-
-###    
-
-
-
 
     total_heats = []
     total_gammas = []
@@ -275,7 +269,7 @@ def calc_heating_rate(Mej,vej, Amin,Amax,ffraction,kappa_effs,alpha_max,alpha_mi
 
 def calc_heating_rate_alpha(Mej,vej, Amin,Amax,ffraction,Yas,kappa_effs,alpha_max,alpha_min,n):
     t_initial = 0.01*day
-    t_final = 1000.*day
+    t_final = 2000.*day
     delta_t = 0.3
 
     Nth = 40

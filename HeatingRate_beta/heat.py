@@ -12,7 +12,7 @@ c = 2.99792458e10
 def calc_heating_rate(Mej,vej, Amin,Amax,ffraction,kappa_effs,alpha_max,alpha_min,n):
 
     t_initial = 0.01*day
-    t_final = 1000.*day
+    t_final = 2000.*day
     delta_t = 0.3#0.3
 
     Nth = 40#40 for default

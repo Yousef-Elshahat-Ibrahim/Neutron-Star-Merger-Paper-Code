@@ -45,7 +45,7 @@ def calc_lightcurve(Mej, vej, alpha_max, alpha_min, n, kappa_low,
         dM_tmps.append(dM)
         M += dM
         be += dbe
-    print(M,be,len(be_tmps))
+    # print(M,be,len(be_tmps))
     bes = np.array(be_tmps)
     dMs = np.array(dM_tmps)
     tds = np.array(td_tmps)
@@ -61,7 +61,7 @@ def calc_lightcurve(Mej, vej, alpha_max, alpha_min, n, kappa_low,
     temps = []
     j = 0
     k = 0
-    while(t < 30.*day):
+    while(t < 100.*day):
         
 
     
@@ -192,7 +192,7 @@ def calc_lightcurve(Mej, vej, alpha_max, alpha_min, n, kappa_low,
                 Ls.append(Ltot)
                 ts.append(t)
                 temps.append(temp)
-        elif(j < 10000):
+        elif(j < 100000):
             if(j%100 == 0):
                 Ls.append(Ltot)
                 ts.append(t)
